@@ -49,12 +49,25 @@ assets/    图片资源 Images
 
 - [CUDA 概念复习：Block / Warp / Tile / SM](zh/26.10.21CUDA概念复习.md)
 
+### 硬件工程与模拟电路 · Hardware Engineering & Analog Circuits
+
+- [硬件工程师思考与模电电路复习：射频实践路径、相量法本质、BJT 与场效应管](zh/26.11.26硬件工程师思考及模电电路复习.md)
+
+### 数字电路与 HDL · Digital Design & HDL
+
+- [Verilog 阻塞与非阻塞：硬件和仿真的差别](zh/26.11.27verilog阻塞和非阻塞.md)
+
+### 编译原理 · Compiler Design
+
+- [编译原理学习 1：全景图与后端深挖（LLVM / SSA / phi 节点）](zh/2026.12.7编译原理学习1.md)
+- [编译原理学习 2：中端优化、别名分析与后端 TableGen/合法化](zh/26.12.8编译原理2.md)
+
 ## 英文翻译进度 · Translation Progress
 
 | 状态 | 数量 |
 | :--- | :--- |
 | 已翻译 Translated | 0 |
-| 待翻译 Pending | 14 |
+| 待翻译 Pending | 18 |
 
 > 翻译计划：保持中文原稿不动，在 `en/` 下建立同名英文版，边翻译边打磨专业英语术语。
 > Translation plan: keep the Chinese originals intact, mirror them under `en/`, and sharpen technical-English terminology along the way.
